@@ -36,6 +36,11 @@ const SITES = [
     title: "기타·베이스 지판",
     desc: "기타와 베이스를 위한 인터랙티브 지판. 원하는 튜닝에서 스케일·코드 모양을 찾아 주고, 소리 재생과 마이크 튜너, 6개 언어를 지원합니다.",
   },
+  {
+    repo: "chimera_global", name: "CHIMERA global", kind: "music", locked: false,
+    title: "목소리 합성기",
+    desc: "폐·성대·혀·입술을 시뮬레이션해 소리를 내는 음성 합성기 CHIMERA의 수정본. 한국어·일본어·중국어로 말하고 노래하며, 휴대폰·태블릿에서 치는 스크롤 건반이 있습니다.",
+  },
 ];
 
 const KIND = {

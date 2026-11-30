@@ -32,6 +32,7 @@ SeokhyeonLeeMed가 GitHub Pages로 운영하는 사이트를 한 장의 지도�
 | `med-map` | SeokhyeonLeeMed/med-map |
 | `fretaid` (구 `fretlab`) | SeokhyeonLeeMed/fretaid |
 | `routine` | `_publish/` → SeokhyeonLeeMed/routine |
+| `chimera_global` | SeokhyeonLeeMed/chimera_global (사이트는 `gh-pages` 브랜치, `tools/deploy-pages.sh`) |
 | `unified_map` | 이 사이트 (SeokhyeonLeeMed/unified_map) |
 | `drosophila-simulator` | 로컬 git만 (원격 없음) |
 | `nangbo-site`, `noraeol-session-bot`, `yt-tools`, `입시자료` | git 아님 |
