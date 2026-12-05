@@ -42,7 +42,7 @@ const SITES = [
     desc: "폐·성대·혀·입술을 시뮬레이션해 소리를 내는 음성 합성기 CHIMERA의 수정본. 한국어·일본어·중국어로 말하고 노래하며, 휴대폰·태블릿에서 치는 스크롤 건반이 있습니다.",
   },
   {
-    repo: "music", name: "Study Player", kind: "music", locked: false,
+    repo: "music", name: "Study Player", kind: "music", locked: true,
     title: "공부용 음악 플레이어",
     desc: "공부할 때 틀어 두는 클래식 음악 플레이어. 자유 이용 녹음으로 만든 기본 곡을 분류별로 듣고, 빗소리·파도·장작불 같은 배경 소리를 섞으면 소리와 계절에 맞는 풍경이 움직입니다.",
   },
