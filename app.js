@@ -27,7 +27,7 @@ const SITES = [
     desc: "학교 공부·외국어·운동 루틴을 매일 체크하는 사이트. 전공 수업이 있는 날은 과목마다 족보 예습부터 네 단계를 순서대로, 운동은 3D 인체 모형에 자극되는 근육을 칠해 보여 주고 매일 알림을 보냅니다.",
   },
   {
-    repo: "general_assistant", name: "General Assistant", kind: "life", locked: true,
+    repo: "general_assistant", name: "General Assistant", short: "Assistant", kind: "life", locked: true,
     title: "개인 비서 대시보드",
     desc: "가계 점검, 식단표, 할 일, 투자 기록을 한곳에서 보는 개인 대시보드. 원본 자료를 읽기만 해서 보여 줍니다.",
   },
@@ -37,9 +37,14 @@ const SITES = [
     desc: "기타와 베이스를 위한 인터랙티브 지판. 원하는 튜닝에서 스케일·코드 모양을 찾아 주고, 소리 재생과 마이크 튜너, 6개 언어를 지원합니다.",
   },
   {
-    repo: "chimera_global", name: "CHIMERA global", kind: "music", locked: false,
+    repo: "chimera_global", name: "CHIMERA global", short: "CHIMERA", kind: "music", locked: false,
     title: "목소리 합성기",
     desc: "폐·성대·혀·입술을 시뮬레이션해 소리를 내는 음성 합성기 CHIMERA의 수정본. 한국어·일본어·중국어로 말하고 노래하며, 휴대폰·태블릿에서 치는 스크롤 건반이 있습니다.",
+  },
+  {
+    repo: "music", name: "Study Player", kind: "music", locked: false,
+    title: "공부용 음악 플레이어",
+    desc: "공부할 때 틀어 두는 클래식 음악 플레이어. 자유 이용 녹음으로 만든 기본 곡을 분류별로 듣고, 빗소리·파도·장작불 같은 배경 소리를 섞으면 소리와 계절에 맞는 풍경이 움직입니다.",
   },
 ];
 
@@ -191,8 +196,9 @@ function drawPins(g) {
     el("circle", { cx: nx, cy: ny, r: 11, class: "num-bg" }, a);
     const n = el("text", { x: nx, y: ny + 4, class: "num" }, a);
     n.textContent = i + 1;
-    const lab = el("text", { x, y: y + 40, class: "pin-label" }, a);
+    const lab = el("text", { x, y: y + 40, class: "pin-label" + (s.short ? " long" : "") }, a);
     lab.textContent = s.name;
+    if (s.short) el("text", { x, y: y + 40, class: "pin-label short" }, a).textContent = s.short;
   });
 }
 

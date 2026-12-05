@@ -14,7 +14,7 @@ SeokhyeonLeeMed가 GitHub Pages로 운영하는 사이트를 한 장의 지도�
 
 ## 사이트 추가·수정
 
-`app.js`의 `SITES`에 항목을 넣는다: `repo`(저장소 이름 = Pages 경로), `name`, `title`, `desc`, `kind`(`med`/`study`/`life`/`music`), `locked`(로그인 필요 여부).
+`app.js`의 `SITES`에 항목을 넣는다: `repo`(저장소 이름 = Pages 경로), `name`, `title`, `desc`, `kind`(`med`/`study`/`life`/`music`), `locked`(로그인 필요 여부), 이름이 길면 `short`(폭 700px 이하 지도에서 대신 보이는 짧은 이름 — 8개일 때 같은 줄 이웃 간격이 좁아 긴 이름이 겹친다).
 지도 좌표는 **손으로 넣지 않는다.** 사이트 개수에 맞춰 지그재그 길(홀수 번호 윗줄, 짝수 번호 아랫줄) 위에 같은 간격으로 놓이고, 언덕 크기·작은 배경 언덕·점선 길도 따라 정해진다(`app.js`의 `X0`·`X1`·`ROW_Y`·`HILL`).
 배열 순서가 곧 번호와 길 순서라 같은 분류끼리 붙여 둔다(지금: 의학 → 어학 → 생활 → 음악). 하나를 덧붙이기만 하면 한쪽 구석에 몰리던 예전 문제(2026-11-23 루틴 점검 추가 때)가 생기지 않는다.
 
@@ -33,6 +33,7 @@ SeokhyeonLeeMed가 GitHub Pages로 운영하는 사이트를 한 장의 지도�
 | `fretaid` (구 `fretlab`) | SeokhyeonLeeMed/fretaid |
 | `routine` | `_publish/` → SeokhyeonLeeMed/routine |
 | `chimera_global` | SeokhyeonLeeMed/chimera_global (사이트는 `gh-pages` 브랜치, `tools/deploy-pages.sh`) |
+| `music` | SeokhyeonLeeMed/music (`web/`을 Actions로 Pages에 게시) |
 | `unified_map` | 이 사이트 (SeokhyeonLeeMed/unified_map) |
 | `drosophila-simulator` | 로컬 git만 (원격 없음) |
 | `nangbo-site`, `noraeol-session-bot`, `yt-tools`, `입시자료` | git 아님 |

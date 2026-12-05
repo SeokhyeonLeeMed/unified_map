@@ -132,6 +132,7 @@ a { color: inherit; }
 }
 #map .pin.hot .halo, #map .pin:focus-visible .halo { r: 40; fill: var(--pin); opacity: 0.2; }
 #map .pin:focus-visible .pin-label { text-decoration: underline; }
+#map .pin .pin-label.short { display: none; }
 
 /* Legend */
 .legend { margin-top: 34px; }
@@ -203,7 +204,9 @@ a { color: inherit; }
   .sheet { padding-top: max(18px, env(safe-area-inset-top)); }
   .map-frame { padding: 4px; }
   #map .pin { transform-box: fill-box; transform-origin: 50% 40%; transform: scale(1.45); }
-  #map .pin .pin-label { font-size: 25px; stroke-width: 7px; }
+  #map .pin .pin-label { font-size: 21px; stroke-width: 6px; }
+  #map .pin .pin-label.long { display: none; }
+  #map .pin .pin-label.short { display: inline; }
   #map .tick, #map .elev, #map .water-label { display: none; }
   .site { grid-template-columns: 1fr; padding: 16px 2px; }
   .site-meta { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 4px 14px; padding-left: 48px; text-align: left; white-space: normal; }
